@@ -1,0 +1,13 @@
+[
+    {
+        "name":     "ServiceBusConnectionString",
+        "type":     "string",
+        "required": true
+    },
+
+    {
+        "name":     "MaxRetries",
+        "type":     "int",
+        "required": true
+    }
+]

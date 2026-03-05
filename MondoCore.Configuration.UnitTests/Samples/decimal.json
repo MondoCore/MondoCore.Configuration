@@ -1,0 +1,9 @@
+[
+    {
+        "name":     "PaymentOverdue",
+        "type":     "decimal",
+        "required": false,
+        "min":      3.5,
+        "max":      7.5
+    }
+]

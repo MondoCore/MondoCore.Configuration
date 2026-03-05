@@ -1,0 +1,20 @@
+[
+    {
+        "type":        "string",
+        "required":    true
+    },
+
+    {
+        "name":     "MaxRetries",
+        "type":     "int",
+        "required": false,
+        "min":      3,
+        "max":      25
+    },
+
+    {
+        "name":     "AllowExternal",
+        "type":     "bool",
+        "required": true
+    }
+]

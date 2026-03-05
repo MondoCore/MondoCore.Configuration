@@ -1,0 +1,16 @@
+[
+    {
+        "name":       "ContactName",
+        "type":       "string",
+        "required":   false,
+        "startswith": "fran",
+        "endswith":   "lin",
+        "contains":   "rank"
+    },
+
+    {
+        "name":       "MaxRetries",
+        "type":       "int",
+        "required":   false
+    }
+]

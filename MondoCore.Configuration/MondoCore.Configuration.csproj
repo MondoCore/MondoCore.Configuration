@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>mondocore;configuration;manifest</PackageTags>
+    <Company>MondoCore</Company>
+    <Product>MondoCore</Product>
+    <Description>Validates a json configuration manifest file against the available configuration entries (app settings)</Description>
+    <Title>MondoCore.Configuration</Title>
+    <Version>1.0.0</Version>
+    <Authors>Jim Lightfoot</Authors>
+    <Copyright>© Jim Lightfoot, All Rights Reserved</Copyright>
+    <PackageProjectUrl>https://github.com/jim-lightfoot/MondoCore</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/jim-lightfoot/MondoCore/MondoCore.Configuration</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+    <PackageReleaseNotes>Initial release</PackageReleaseNotes>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\README.md">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Configuration" Version="10.0.3" />
+    <PackageReference Include="MondoCore.Common" Version="3.6.0" />
+  </ItemGroup>
+
+</Project>
