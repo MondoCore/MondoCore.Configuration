@@ -1,0 +1,16 @@
+[
+    {
+        "name":       "Environment",
+        "type":       "string",
+        "required":   true,
+        "oneof":      "dev,test,stage,prod"
+    },
+
+    {
+        "name":     "MaxRetries",
+        "type":     "int",
+        "required": false,
+        "min":      3,
+        "max":      25
+    }
+]

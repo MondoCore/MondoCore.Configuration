@@ -1,0 +1,10 @@
+[
+    {
+        "name":       "Website",
+        "type":       "url",
+        "required":   true,
+        "startswith": "https://bob",
+        "endswith":   ".com",
+        "contains":   "uncle"
+    }
+]

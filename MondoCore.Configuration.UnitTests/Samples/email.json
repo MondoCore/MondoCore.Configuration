@@ -1,0 +1,10 @@
+[
+    {
+        "name":       "Email",
+        "type":       "email",
+        "required":   true,
+        "startswith": "bob",
+        "endswith":   ".com",
+        "contains":   "jones"
+    }
+]

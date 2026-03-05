@@ -1,0 +1,10 @@
+[
+    {
+        "name":       "ContactName",
+        "type":       "string",
+        "required":   true,
+        "startswith": "fran",
+        "endswith":   "lin",
+        "contains":   "rank"
+    }
+]

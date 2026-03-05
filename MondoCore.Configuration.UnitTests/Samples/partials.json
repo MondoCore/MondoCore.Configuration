@@ -1,0 +1,7 @@
+[
+    {
+        "name":       "OTEL_*",
+        "type":       "string",
+        "required":   false
+    }
+]
